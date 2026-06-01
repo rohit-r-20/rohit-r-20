@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=ROHIT%20R&font=TimesNewRoman&fontSize=56&fontColor=fff&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20Builder%20of%20Intelligent%20Systems&descAlignY=62&descSize=17&descColor=a9d5ff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=ROHIT%20R&fontSize=56&fontColor=fff&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20Builder%20of%20Intelligent%20Systems&descAlignY=62&descSize=17&descColor=a9d5ff&fontFamily=Georgia" width="100%"/>
 </div>
 
 <div align="center">
@@ -93,20 +93,20 @@ class RohitR:
 
 <div align="center">
 
-<a href="https://github.com/rohit-r-20">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohit-r-20&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
-<a href="https://github.com/rohit-r-20">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit-r-20&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=7&border_radius=10"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohit-r-20&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10&rank_icon=github&cache_seconds=86400"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit-r-20&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=7&border_radius=10&cache_seconds=86400"/>
 
 </div>
+
+<br/>
 
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=rohit-r-20&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
 
 </div>
+
+<br/>
 
 <div align="center">
 
@@ -120,7 +120,7 @@ class RohitR:
 
 <div align="center">
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=rohit-r-20&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=rohit-r-20&theme=tokyonight&no-frame=true&no-bg=true&column=4&row=2&margin-w=10&margin-h=10)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
